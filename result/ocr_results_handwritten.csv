@@ -1,0 +1,4 @@
+File name,Answer,Predict,CER (raw),CER (standardization)
+image_1.png,Deep learning is a fascinating field of science.,Deep learning is a fascinating field of science .,0.0208,0.0
+image_2.png,Deep Learning is transforming a lot of industries,Deep learning is transforming a lot of industries,0.0204,0.0
+AVERAGE,,,0.0206,0.0

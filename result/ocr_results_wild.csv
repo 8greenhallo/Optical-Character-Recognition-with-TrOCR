@@ -1,0 +1,4 @@
+File name,Answer,Predict,CER (raw),CER (standardization)
+image_1.jpg,UNITED,ONLED,0.5,0.5
+image_2.jpg,STATES,CASH,0.8333,0.8333
+AVERAGE,,,0.6666,0.6666

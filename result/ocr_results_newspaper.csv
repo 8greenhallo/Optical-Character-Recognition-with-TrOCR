@@ -1,0 +1,4 @@
+File name,Answer,Predict,CER (raw),CER (standardization)
+image_1.jpg,And the Struggle Can Only Be Kept Up While,ONLED,0.9762,0.9048
+image_2.jpg,"Fort Monroe, Va., July 31.--Almost the",CASH,0.9737,0.9062
+AVERAGE,,,0.975,0.9055
